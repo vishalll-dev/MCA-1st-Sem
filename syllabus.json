@@ -1,0 +1,1130 @@
+{
+  "subjects": [
+    {
+      "code": "BMC101",
+      "name": "Fundamental of Computers & Emerging Technologies",
+      "units": [
+        {
+          "unit": 1,
+          "sections": [
+            {
+              "heading": "Introduction to Computer",
+              "topics": [
+                "Computer Definition",
+                "Computer Hardware",
+                "Computer Software"
+              ]
+            },
+            {
+              "heading": "Computer Components",
+              "topics": [
+                "Hardware Intro",
+                "Input Devices",
+                "Output Devices",
+                "CPU",
+                "Primary Memory",
+                "Secondary Memory",
+                "Software Intro",
+                "Software Types",
+                "System Software",
+                "Application Software"
+              ]
+            },
+            {
+              "heading": "Computer Languages",
+              "topics": [
+                "Computer Languages Intro",
+                "Compiler",
+                "Interpreter",
+                "Assembler"
+              ]
+            },
+            {
+              "heading": "Problem Solving Concept",
+              "topics": [
+                "Algorithms Intro",
+                "Algorithm Definition",
+                "Algorithm Characteristics",
+                "Algorithm Limitations",
+                "Pseudo-code Conditions",
+                "Pseudo-code Loops"
+              ]
+            }
+          ]
+        },
+        {
+          "unit": 2,
+          "sections": [
+            {
+              "heading": "Operating System",
+              "topics": [
+                "OS Definition",
+                "OS Functions",
+                "OS Types",
+                "OS Classification",
+                "CLI OS Elements",
+                "GUI OS Elements"
+              ]
+            },
+            {
+              "heading": "Computer Network",
+              "topics": [
+                "Network Overview",
+                "Network Types",
+                "LAN",
+                "WAN",
+                "MAN",
+                "Data Communication",
+                "Network Topologies"
+              ]
+            }
+          ]
+        },
+        {
+          "unit": 3,
+          "sections": [
+            {
+              "heading": "Internet",
+              "topics": [
+                "Internet Overview",
+                "Internet Architecture",
+                "Internet Functioning",
+                "WWW",
+                "FTP",
+                "Telnet",
+                "Gopher",
+                "Search Engines",
+                "E-mail",
+                "Web Browsers"
+              ]
+            },
+            {
+              "heading": "Internet of Things (IoT)",
+              "topics": [
+                "IoT Definition",
+                "Sensors",
+                "Sensor Types",
+                "Sensor Features",
+                "Smart Cities",
+                "Industrial IoT (IIoT)"
+              ]
+            }
+          ]
+        },
+        {
+          "unit": 4,
+          "sections": [
+            {
+              "heading": "Blockchain",
+              "topics": [
+                "Blockchain Intro",
+                "Blockchain Overview",
+                "Blockchain Features",
+                "Blockchain Limitations",
+                "Blockchain Applications",
+                "Blockchain Fundamentals"
+              ]
+            },
+            {
+              "heading": "Cryptocurrencies",
+              "topics": [
+                "Cryptocurrencies Intro",
+                "Crypto Applications",
+                "Crypto Use Cases"
+              ]
+            },
+            {
+              "heading": "Cloud Computing",
+              "topics": [
+                "Cloud Computing Nature",
+                "Cloud Benefits",
+                "AWS",
+                "Google Cloud",
+                "Microsoft Cloud",
+                "IBM Cloud"
+              ]
+            }
+          ]
+        },
+        {
+          "unit": 5,
+          "sections": [
+            {
+              "heading": "Emerging Technologies",
+              "topics": [
+                "Emerging Tech Intro",
+                "Emerging Tech Overview",
+                "Emerging Tech Features",
+                "Emerging Tech Limitations",
+                "Emerging Tech Applications",
+                "AR",
+                "VR",
+                "Grid Computing",
+                "Green Computing",
+                "Big Data Analytics",
+                "Quantum Computing",
+                "Brain Computer Interface"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BMC102",
+      "name": "Problem Solving using C",
+
+      "units": [
+        {
+          "unit": 1,
+          "sections": [
+            {
+              "heading": "Basics of Programming",
+              "topics": [
+                "Problem Solving Approaches",
+                "High-Level Languages",
+                "Program Development",
+                "Algorithm Concept",
+                "Flowchart Concept",
+                "Structured Programming",
+                "Role of Structured Prog."
+              ]
+            },
+            {
+              "heading": "Basics of C",
+              "topics": [
+                "History of C",
+                "Features of C",
+                "C Program Structure",
+                "Compiling C",
+                "Linking & Running C",
+                "Character Set",
+                "Tokens",
+                "Keywords",
+                "Identifiers",
+                "Constants",
+                "Variables",
+                "Instructions",
+                "Data Types",
+                "Standard Input/Output",
+                "Operators and Expressions"
+              ]
+            }
+          ]
+        },
+        {
+          "unit": 2,
+          "sections": [
+            {
+              "heading": "Conditional Program Execution",
+              "topics": [
+                "if Statement",
+                "if-else Statement",
+                "Nested if-else",
+                "Switch Statement",
+                "Switch Restrictions",
+                "break in Switch",
+                "default in Switch",
+                "switch vs if-else"
+              ]
+            },
+            {
+              "heading": "Loops and Iteration",
+              "topics": [
+                "for Loop",
+                "while Loop",
+                "do-while Loop",
+                "Multiple Loop Variables",
+                "Nested Loops",
+                "Assignment Operators",
+                "break Statement",
+                "continue Statement"
+              ]
+            },
+            {
+              "heading": "Functions",
+              "topics": [
+                "Functions Intro",
+                "Function Types",
+                "Function Declaration",
+                "Function Calls",
+                "Defining Functions",
+                "Function Prototypes",
+                "Passing Arguments",
+                "Return Values",
+                "Multifunction Programs",
+                "Call by Value",
+                "Recursive Functions"
+              ]
+            }
+          ]
+        },
+        {
+          "unit": 3,
+          "sections": [
+            {
+              "heading": "Arrays",
+              "topics": [
+                "Array Notation",
+                "1D Array Declaration",
+                "Initializing Arrays",
+                "Accessing Elements",
+                "Manipulating Elements",
+                "Varying Size Arrays",
+                "2D Arrays",
+                "Multidimensional Arrays"
+              ]
+            },
+            {
+              "heading": "Pointers",
+              "topics": [
+                "Pointers Intro",
+                "Pointer Characteristics",
+                "* and & Operators",
+                "Pointer Declaration",
+                "Pointer Arithmetic",
+                "Call by Reference",
+                "Passing Pointers",
+                "Array of Pointers",
+                "Function Pointers",
+                "Pointer to Pointer"
+              ]
+            },
+            {
+              "heading": "Strings",
+              "topics": [
+                "Strings Intro",
+                "Initializing Strings",
+                "Accessing Strings",
+                "Array of Strings",
+                "Strings to Functions",
+                "String Functions"
+              ]
+            }
+          ]
+        },
+        {
+          "unit": 4,
+          "sections": [
+            {
+              "heading": "Structure",
+              "topics": [
+                "Structure Intro",
+                "Initializing Structure",
+                "Defining Structure",
+                "Accessing Members",
+                "Member Operations",
+                "Structure Operations",
+                "Nested Structure",
+                "Array of Structures",
+                "Pointers to Structure"
+              ]
+            },
+            {
+              "heading": "Union",
+              "topics": [
+                "Union Intro",
+                "Declaring Union",
+                "Union Usage",
+                "Union Operations"
+              ]
+            },
+            {
+              "heading": "Enumerated Data Types",
+              "topics": [
+                "Enums Intro",
+                "Enum Declaration & Usage"
+              ]
+            },
+            {
+              "heading": "Storage Classes",
+              "topics": [
+                "Storage Classes Intro",
+                "auto Class",
+                "register Class",
+                "static Class",
+                "extern Class"
+              ]
+            }
+          ]
+        },
+        {
+          "unit": 5,
+          "sections": [
+            {
+              "heading": "Dynamic Memory Allocation",
+              "topics": [
+                "Dynamic Memory Intro",
+                "malloc()",
+                "calloc()",
+                "realloc()",
+                "free()"
+              ]
+            },
+            {
+              "heading": "File Handling",
+              "topics": [
+                "File Handling Basics",
+                "File Types",
+                "File Operations",
+                "File Pointer",
+                "File Modes",
+                "File Functions",
+                "CLI File Handling",
+                "Record I/O"
+              ]
+            },
+            {
+              "heading": "Graphics",
+              "topics": [
+                "Graphics Intro",
+                "Graphics Constants",
+                "Graphics Data Types",
+                "Graphics Global Vars",
+                "Drawing Functions",
+                "Drawing Images",
+                "Filling Images",
+                "Program GUI Interaction"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BMC103",
+      "name": "Principles of Management & Communication",
+
+      "units": [
+        {
+          "unit": 1,
+          "sections": [
+            {
+              "heading": "Management",
+              "topics": [
+                "Management Need",
+                "Management Scope",
+                "Management Meaning",
+                "Management Definition",
+                "Management Process",
+                "Management Thought",
+                "F.W. Taylor's Theory",
+                "Henry Fayol's Theory",
+                "Hawthorne Studies",
+                "Efficient Management"
+              ]
+            }
+          ]
+        },
+        {
+          "unit": 2,
+          "sections": [
+            {
+              "heading": "Planning",
+              "topics": [
+                "Planning Need",
+                "Planning Scope",
+                "Planning Importance",
+                "Planning Steps",
+                "Decision Making Model"
+              ]
+            },
+            {
+              "heading": "Organizing",
+              "topics": [
+                "Organizing Need",
+                "Organizing Importance",
+                "Org. Design",
+                "Org. Structure",
+                "Centralization",
+                "Decentralization",
+                "Delegation"
+              ]
+            }
+          ]
+        },
+        {
+          "unit": 3,
+          "sections": [
+            {
+              "heading": "Motivation",
+              "topics": [
+                "Motivation Meaning",
+                "Motivation Importance",
+                "Motivation Need",
+                "Motivation Theories"
+              ]
+            },
+            {
+              "heading": "Leadership",
+              "topics": [
+                "Leadership Meaning",
+                "Leadership Need",
+                "Leadership Importance",
+                "Leadership Styles",
+                "Effective Leader Qualities"
+              ]
+            },
+            {
+              "heading": "Directing",
+              "topics": ["Principles of Directing"]
+            },
+            {
+              "heading": "Controlling",
+              "topics": [
+                "Control Process",
+                "Control Techniques"
+              ]
+            }
+          ]
+        },
+        {
+          "unit": 4,
+          "sections": [
+            {
+              "heading": "Introduction to Communication",
+              "topics": [
+                "Communication Intro",
+                "Communication Levels",
+                "Communication Barriers",
+                "Communication Process",
+                "Non-Verbal Comm."
+              ]
+            },
+            {
+              "heading": "Flow of Communication",
+              "topics": [
+                "Downward Comm.",
+                "Upward Comm.",
+                "Lateral/Horizontal Comm.",
+                "Peer Group Comm."
+              ]
+            },
+            {
+              "heading": "Technology Enabled Communication",
+              "topics": [
+                "Tech-Enabled Comm.",
+                "Impact of Technology",
+                "Choosing Comm. Tech",
+                "Technical Comm. Importance"
+              ]
+            }
+          ]
+        },
+        {
+          "unit": 5,
+          "sections": [
+            {
+              "heading": "Business Letters",
+              "topics": [
+                "Business Letters Intro",
+                "Sales Letters",
+                "Credit Letters",
+                "Claim Letters",
+                "Adjustment Letters",
+                "Job Application Letters",
+                "Resume Writing"
+              ]
+            },
+            {
+              "heading": "Reports",
+              "topics": [
+                "Report Types",
+                "Report Structure",
+                "Report Style",
+                "Report Writing"
+              ]
+            },
+            {
+              "heading": "Technical Proposal",
+              "topics": [
+                "Proposal Parts",
+                "Proposal Types",
+                "Proposal Writing",
+                "Proposal Significance"
+              ]
+            },
+            {
+              "heading": "Effective Communication and Delivery",
+              "topics": [
+                "Nuances of Delivery",
+                "Body Language",
+                "Speech Dimensions",
+                "Syllable",
+                "Accent",
+                "Pitch",
+                "Rhythm",
+                "Intonation",
+                "Paralinguistic Features"
+              ]
+            },
+            {
+              "heading": "Communication Skills",
+              "topics": [
+                "Communication Skills",
+                "Presentation Strategies",
+                "Group Discussion",
+                "Interview Skills"
+              ]
+            },
+            {
+              "heading": "Professional Communication Activities",
+              "topics": ["Workshop", "Conference", "Seminars"]
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "code": "BMC104",
+      "name": "Discrete Mathematics",
+
+      "units": [
+        {
+          "unit": 1,
+          "sections": [
+            {
+              "heading": "Set Theory",
+              "topics": [
+                "Set Theory Intro",
+                "Sets & Cardinals",
+                "Venn Diagrams",
+                "Combination of Sets",
+                "Multisets",
+                "Ordered Pairs",
+                "Set Identities"
+              ]
+            },
+            {
+              "heading": "Relations",
+              "topics": [
+                "Relations Definition",
+                "Relation Operations",
+                "Composite Relations",
+                "Relation Properties",
+                "Equality of Relations",
+                "Partial Order Relation"
+              ]
+            },
+            {
+              "heading": "Functions",
+              "topics": [
+                "Functions Definition",
+                "Function Classification",
+                "Function Operations",
+                "Recursive Functions"
+              ]
+            }
+          ]
+        },
+        {
+          "unit": 2,
+          "sections": [
+            {
+              "heading": "Posets, Hasse Diagram and Lattices",
+              "topics": [
+                "Posets Intro",
+                "Partially Ordered Sets",
+                "Combining Posets",
+                "Hasse Diagram",
+                "Lattices Intro",
+                "Lattice Properties",
+                "Bounded Lattice",
+                "Complemented Lattice",
+                "Modular Lattice",
+                "Complete Lattice"
+              ]
+            },
+            {
+              "heading": "Boolean Algebra",
+              "topics": [
+                "Boolean Algebra Intro",
+                "Boolean Axioms",
+                "Boolean Theorems",
+                "Boolean Functions",
+                "Function Simplification",
+                "Karnaugh Maps",
+                "Logic Gates"
+              ]
+            }
+          ]
+        },
+        {
+          "unit": 3,
+          "sections": [
+            {
+              "heading": "Propositional Logic",
+              "topics": [
+                "Propositions",
+                "Truth Tables",
+                "Tautology",
+                "Contradiction",
+                "Algebra of Propositions",
+                "Theory of Inference",
+                "Natural Deduction"
+              ]
+            },
+            {
+              "heading": "Predicate Logic",
+              "topics": [
+                "Predicate Theory",
+                "First Order Logic",
+                "Predicate Formulas",
+                "Quantifiers",
+                "Predicate Inference"
+              ]
+            }
+          ]
+        },
+        {
+          "unit": 4,
+          "sections": [
+            {
+              "heading": "Algebraic Structures",
+              "topics": [
+                "Algebraic Struct. Intro",
+                "Algebraic Struct. Props",
+                "Algebraic Struct. Types",
+                "Semigroup",
+                "Monoid",
+                "Group",
+                "Abelian Group",
+                "Group Properties",
+                "Subgroup",
+                "Cyclic Group",
+                "Cosets",
+                "Permutation Groups",
+                "Group Homomorphism",
+                "Group Isomorphism"
+              ]
+            },
+            {
+              "heading": "Rings and Fields",
+              "topics": [
+                "Rings Definition",
+                "Ring Properties",
+                "Fields Definition",
+                "Field Properties"
+              ]
+            }
+          ]
+        },
+        {
+          "unit": 5,
+          "sections": [
+            {
+              "heading": "Natural Numbers",
+              "topics": [
+                "Natural Numbers Intro",
+                "Peano's Axioms",
+                "Mathematical Induction",
+                "Strong Induction",
+                "Nonzero Base Induction"
+              ]
+            },
+            {
+              "heading": "Recurrence Relations and Generating Functions",
+              "topics": [
+                "Recurrence Intro",
+                "Generating Functions",
+                "Gen. Function Properties",
+                "Const-Coeff. Recurrence",
+                "Non-Const. Recurrence",
+                "Solving Recurrences"
+              ]
+            },
+            {
+              "heading": "Combinatorics",
+              "topics": [
+                "Combinatorics Intro",
+                "Counting Techniques",
+                "Pigeonhole Principle",
+                "Polya's Theorem"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "code": "BMC105",
+      "name": "Computer Organization & Architecture",
+
+      "units": [
+        {
+          "unit": 1,
+          "sections": [
+            {
+              "heading": "Introduction to Digital Systems",
+              "topics": [
+                "Digital Systems Intro",
+                "Functional Units",
+                "Unit Interconnections",
+                "Buses",
+                "Bus Architecture",
+                "Bus Types",
+                "Bus Arbitration",
+                "Register Transfer",
+                "Bus Transfer",
+                "Memory Transfer"
+              ]
+            },
+            {
+              "heading": "Processor Organization",
+              "topics": [
+                "Register Organization",
+                "Stack Organization",
+                "Addressing Modes"
+              ]
+            }
+          ]
+        },
+        {
+          "unit": 2,
+          "sections": [
+            {
+              "heading": "Arithmetic and Logic Unit (ALU)",
+              "topics": [
+                "ALU Intro",
+                "Carry Look-Ahead Adder",
+                "Division Operations",
+                "Logic Operations",
+                "ALU Design"
+              ]
+            },
+            {
+              "heading": "Multiplication",
+              "topics": [
+                "Signed Multiplication",
+                "Booth's Algorithm",
+                "Array Multiplier"
+              ]
+            },
+            {
+              "heading": "Floating Point Arithmetic",
+              "topics": [
+                "Floating Point Ops",
+                "IEEE Floating Point"
+              ]
+            }
+          ]
+        },
+        {
+          "unit": 3,
+          "sections": [
+            {
+              "heading": "Control Unit",
+              "topics": [
+                "Control Unit Intro",
+                "Instruction Types",
+                "Instruction Formats",
+                "Instruction Cycle",
+                "Instruction Sub-Cycles",
+                "Fetch Cycle",
+                "Execute Cycle",
+                "Micro-Operations",
+                "Instruction Execution",
+                "Program Control",
+                "RISC",
+                "Pipelining"
+              ]
+            },
+            {
+              "heading": "Hardwired and Microprogrammed Control",
+              "topics": [
+                "Hardwired Control",
+                "Microprogrammed Control",
+                "Microprogram Sequencing",
+                "Horizontal Microprog.",
+                "Vertical Microprog."
+              ]
+            }
+          ]
+        },
+        {
+          "unit": 4,
+          "sections": [
+            {
+              "heading": "Memory Organization",
+              "topics": [
+                "Memory Concept",
+                "Memory Hierarchy",
+                "Semiconductor RAM",
+                "2D Memory Org.",
+                "2½D Memory Org.",
+                "ROM Memories"
+              ]
+            },
+            {
+              "heading": "Cache Memory",
+              "topics": [
+                "Cache Memory Concept",
+                "Cache Design Issues",
+                "Cache Performance",
+                "Address Mapping",
+                "Replacement Techniques"
+              ]
+            },
+            {
+              "heading": "Auxiliary Memory",
+              "topics": ["Magnetic Disk", "Magnetic Tape", "Optical Disks"]
+            },
+            {
+              "heading": "Virtual Memory",
+              "topics": [
+                "Virtual Memory Concept",
+                "Virtual Memory Impl."
+              ]
+            }
+          ]
+        },
+        {
+          "unit": 5,
+          "sections": [
+            {
+              "heading": "Input / Output Organization",
+              "topics": ["Peripheral Devices", "I/O Interface", "I/O Ports"]
+            },
+            {
+              "heading": "Interrupts",
+              "topics": [
+                "Interrupts",
+                "Interrupt Hardware",
+                "Interrupt Types",
+                "Exceptions"
+              ]
+            },
+            {
+              "heading": "Modes of Data Transfer",
+              "topics": [
+                "Programmed I/O",
+                "Interrupt-Driven I/O",
+                "DMA",
+                "I/O Channels",
+                "I/O Processors"
+              ]
+            },
+            {
+              "heading": "Serial Communication",
+              "topics": [
+                "Serial Comm. Intro",
+                "Synchronous Comm.",
+                "Asynchronous Comm.",
+                "Standard Interfaces"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+    {
+      "code": "BMC106",
+      "name": "Cyber Security",
+      "units": [
+        {
+          "unit": 1,
+          "sections": [
+            {
+              "heading": "Introduction to Information Systems",
+              "topics": [
+                "Info Systems Intro",
+                "Info System Types",
+                "Info System Development"
+              ]
+            },
+            {
+              "heading": "Introduction to Information Security",
+              "topics": [
+                "Info Security Intro",
+                "CIA Triad",
+                "Info Security Need",
+                "Info System Threats",
+                "Information Assurance",
+                "Security Risk Analysis",
+                "Cyber Security"
+              ]
+            }
+          ]
+        },
+        {
+          "unit": 2,
+          "sections": [
+            {
+              "heading": "Application Security",
+              "topics": [
+                "Database Security",
+                "E-mail Security",
+                "Internet Security"
+              ]
+            },
+            {
+              "heading": "Data Security Considerations",
+              "topics": ["Data Backups", "Archival Storage", "Data Disposal"]
+            },
+            {
+              "heading": "Security Technology",
+              "topics": [
+                "Firewall",
+                "VPNs",
+                "IDS",
+                "Access Control"
+              ]
+            },
+            {
+              "heading": "Security Threats",
+              "topics": [
+                "Viruses",
+                "Worms",
+                "Trojan Horse",
+                "Bombs",
+                "Trapdoors",
+                "Spoofs",
+                "E-mail Viruses",
+                "Macro Viruses",
+                "Malicious Software",
+                "Network Attacks",
+                "DoS Attacks"
+              ]
+            }
+          ]
+        },
+        {
+          "unit": 3,
+          "sections": [
+            {
+              "heading": "Introduction to E-Commerce",
+              "topics": [
+                "E-Commerce Intro",
+                "E-Commerce Threats",
+                "E-Payment Systems",
+                "e-Cash",
+                "Credit Cards",
+                "Debit Cards"
+              ]
+            },
+            {
+              "heading": "Digital Signature and Cryptography",
+              "topics": ["Digital Signature", "Cryptography"]
+            },
+            {
+              "heading": "Developing Secure Information Systems",
+              "topics": [
+                "Secure Systems Dev.",
+                "App Dev. Security",
+                "Security Governance",
+                "Risk Management",
+                "Security Architecture"
+              ]
+            },
+            {
+              "heading": "Hardware and Physical Security",
+              "topics": [
+                "Hardware Security Issues",
+                "Data Storage Security",
+                "Downloadable Devices Sec.",
+                "IT Asset Physical Sec.",
+                "Access Control",
+                "CCTV Surveillance",
+                "Backup Security"
+              ]
+            }
+          ]
+        },
+        {
+          "unit": 4,
+          "sections": [
+            {
+              "heading": "Security Policies",
+              "topics": [
+                "Security Policies Intro",
+                "Need for Policies",
+                "Policy Review Process",
+                "Policy Publication",
+                "Policy Notification"
+              ]
+            },
+            {
+              "heading": "Types of Security Policies",
+              "topics": [
+                "WWW Policies",
+                "Email Security Policies",
+                "Corporate Policies",
+                "Sample Security Policies"
+              ]
+            },
+            {
+              "heading": "Case Study",
+              "topics": ["Corporate Security Case Study"]
+            }
+          ]
+        },
+        {
+          "unit": 5,
+          "sections": [
+            {
+              "heading": "Information Security Standards",
+              "topics": [
+                "Info Security Standards",
+                "ISO Standards",
+                "IT Act",
+                "Copyright Act",
+                "IPR"
+              ]
+            },
+            {
+              "heading": "Cyber Crimes and Cyber Laws",
+              "topics": [
+                "Cyber Crimes",
+                "Cyber Laws in India",
+                "IT Act 2000 Provisions"
+              ]
+            },
+            {
+              "heading": "Intellectual Property and Related Laws",
+              "topics": [
+                "Intellectual Property Law",
+                "Copyright Law",
+                "Semiconductor Law",
+                "Patent Law"
+              ]
+            },
+            {
+              "heading": "Software Piracy and Licensing",
+              "topics": ["Software Piracy", "Software License"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

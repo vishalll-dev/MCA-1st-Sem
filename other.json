@@ -1,0 +1,106 @@
+
+
+[
+    {
+      "code": "BMC151",
+      "name": "Problem Solving using C Lab",
+      "units": [
+        {
+          "unit": 0,
+          "sections": [
+            {
+              "heading": "Introduction of Problem Solving using C Lab",
+              "topics": [
+                "History of Problem Solving using C Lab",
+                "Best Book",
+                "Reaching this"
+              ]
+            }
+          ]
+        },
+        {
+          "unit": 1,
+          "sections": [
+            {
+              "heading": "Basics",
+              "topics": [
+                "Problem Solving",
+                "Van Aarekh (Venn Diagram)",
+                "Role of Structure of Problem Solving using C Lab"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BMC152",
+      "name": "Computer Organization & Architecture Lab",
+      "units": [
+        {
+          "unit": 0,
+          "sections": [
+            {
+              "heading": "Introduction of Computer Organization & Architecture Lab",
+              "topics": [
+                "History of Computer Organization & Architecture Lab",
+                "Best Book",
+                "Reaching this"
+              ]
+            }
+          ]
+        },
+        {
+          "unit": 1,
+          "sections": [
+            {
+              "heading": "Basics",
+              "topics": [
+                "Problem Solving",
+                "Van Aarekh (Venn Diagram)",
+                "Role of Structure of Computer Organization & Architecture Lab"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BMC153",
+      "name": "Professional Communication Lab",
+      "units": [
+        {
+          "unit": 0,
+          "sections": [
+            {
+              "heading": "Introduction of Professional Communication Lab",
+              "topics": [
+                "History of Professional Communication Lab",
+                "Best Book",
+                "Reaching this"
+              ]
+            }
+          ]
+        },
+        {
+          "unit": 1,
+          "sections": [
+            {
+              "heading": "Basics",
+              "topics": [
+                "Problem Solving",
+                "Van Aarekh (Venn Diagram)",
+                "Role of Structure of Professional Communication Lab"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+
+
+
+
+
+
+]
