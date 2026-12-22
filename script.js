@@ -100,7 +100,7 @@ function showSubject() {
   content.replaceChildren(el('h2', s.name), el('div', s.code), status, bar);
   (s.units || []).forEach(u => {
     const box = el('details');
-    box.open = true;
+    box.open = false;
     box.append(el('summary', `Unit ${u.unit}`));
     const sections = u.sections || [{ heading: u.heading, topics: u.topics }];
     sections.forEach(sec => {
