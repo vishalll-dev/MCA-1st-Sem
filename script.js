@@ -132,7 +132,7 @@ function showSubject() {
     
 document.getElementById('file').onclick = e => {
   e.preventDefault();
-  window.open('https://www.aktuonline.com/', '_blank', 'noopener,noreferrer');
+  window.open('https://www.aktuonline.com/mca.html#1s', '_blank', 'noopener,noreferrer');
 };
 
 fetch('syllabus.json', { cache: 'no-store' })
